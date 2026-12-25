@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="640" viewBox="0 0 1420 640" font-family="'Comic Sans MS', 'Comic Neue', 'Trebuchet MS', Arial, sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect width="1420" height="640" fill="#fffbe0"/>
+<text x="40" y="46" font-size="26" font-weight="700" fill="#111">Graph-based "агент": версия 14, финальная, точно финальная</text>
+<text x="40" y="70" font-size="14" fill="#444">30 узлов, 5 вызовов LLM, каждый шаг расписан заранее. Клиент написал не по сценарию - рисуем ещё квадратик.</text>
+<path d="M127 111 Q240 72 368 117" fill="none" stroke="#ff0033" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M368 117 Q565 113 605 106" fill="none" stroke="#b400ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M605 106 Q712 119 804 119" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M804 119 Q876 122 1029 131" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1029 131 Q1066 69 1256 110" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1256 110 Q671 140 155 206" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M155 206 Q298 273 382 222" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M382 222 Q475 172 574 221" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M574 221 Q694 163 811 226" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M811 226 Q898 282 1038 219" fill="none" stroke="#ff0033" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1038 219 Q1176 243 1243 223" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1243 223 Q661 276 125 318" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M125 318 Q232 328 382 315" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M382 315 Q406 385 601 327" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M601 327 Q752 306 797 304" fill="none" stroke="#ff0033" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M797 304 Q936 337 1034 312" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1034 312 Q1084 254 1256 304" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1256 304 Q741 345 148 406" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M148 406 Q192 341 381 405" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M381 405 Q458 464 588 426" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M588 426 Q733 481 819 426" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M819 426 Q1000 475 1046 403" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1046 403 Q1111 394 1276 418" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1276 418 Q730 526 130 508" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M130 508 Q217 537 374 510" fill="none" stroke="#b400ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M374 510 Q403 460 591 519" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M591 519 Q750 496 802 514" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M802 514 Q847 528 1049 522" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1049 522 Q1164 556 1263 507" fill="none" stroke="#ff0033" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M127 111 Q434 289 601 327" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M819 426 Q787 240 804 119" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M601 327 Q764 367 802 514" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M591 519 Q1001 487 1276 418" fill="none" stroke="#ff0033" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M574 221 Q401 175 127 111" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1029 131 Q929 114 804 119" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M588 426 Q723 307 1034 312" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M127 111 Q525 281 1046 403" fill="none" stroke="#b400ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M819 426 Q897 275 804 119" fill="none" stroke="#b400ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1049 522 Q757 339 574 221" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M368 117 Q377 239 381 405" fill="none" stroke="#ff0033" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M588 426 Q871 277 1243 223" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1263 507 Q1220 387 1243 223" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M819 426 Q790 416 797 304" fill="none" stroke="#0044ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1256 110 Q1128 281 1034 312" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M382 315 Q320 320 125 318" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1263 507 Q929 299 605 106" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1034 312 Q880 214 605 106" fill="none" stroke="#ff0033" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1243 223 Q1268 251 1276 418" fill="none" stroke="#0044ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M382 222 Q710 170 1038 219" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M811 226 Q999 162 1256 110" fill="none" stroke="#b400ff" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1038 219 Q1199 217 1256 304" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M368 117 Q234 220 155 206" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1276 418 Q1327 290 1243 223" fill="none" stroke="#b400ff" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1034 312 Q908 340 819 426" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#g)" opacity="0.8"/>
+<path d="M1049 522 Q963 306 804 119" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#g)" opacity="0.8"/>
+<g transform="rotate(4.6 127 111)"><rect x="38" y="88" width="177" height="46" rx="10" fill="#ff2d95" stroke="#111" stroke-width="2.5"/><text x="127" y="116" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Триггер: сообщение</text></g>
+<g transform="rotate(3.5 368 117)"><rect x="280" y="94" width="177" height="46" rx="10" fill="#00ffa8" stroke="#111" stroke-width="2.5"/><text x="368" y="122" font-size="13" font-weight="700" text-anchor="middle" fill="#111">LLM: определи интент</text></g>
+<g transform="rotate(3.4 605 106)"><rect x="516" y="83" width="177" height="46" rx="10" fill="#ffe600" stroke="#111" stroke-width="2.5"/><text x="605" y="111" font-size="13" font-weight="700" text-anchor="middle" fill="#111">IF интент == "тариф"</text></g>
+<g transform="rotate(-3.5 804 119)"><rect x="715" y="96" width="177" height="46" rx="10" fill="#b400ff" stroke="#111" stroke-width="2.5"/><text x="804" y="124" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">IF интент == "оплата"</text></g>
+<g transform="rotate(2.7 1029 131)"><rect x="941" y="108" width="177" height="46" rx="10" fill="#ff2d95" stroke="#111" stroke-width="2.5"/><text x="1029" y="136" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">IF интент == "другое"</text></g>
+<g transform="rotate(-4.1 1256 110)"><rect x="1168" y="87" width="177" height="46" rx="10" fill="#ff7a00" stroke="#111" stroke-width="2.5"/><text x="1256" y="115" font-size="13" font-weight="700" text-anchor="middle" fill="#111">LLM: извлеки email</text></g>
+<g transform="rotate(-4.2 155 206)"><rect x="66" y="183" width="177" height="46" rx="10" fill="#00e5ff" stroke="#111" stroke-width="2.5"/><text x="155" y="211" font-size="13" font-weight="700" text-anchor="middle" fill="#111">IF email валиден?</text></g>
+<g transform="rotate(-1.4 382 222)"><rect x="294" y="199" width="177" height="46" rx="10" fill="#b400ff" stroke="#111" stroke-width="2.5"/><text x="382" y="227" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">HTTP: биллинг</text></g>
+<g transform="rotate(-0.3 574 221)"><rect x="485" y="198" width="177" height="46" rx="10" fill="#7cff00" stroke="#111" stroke-width="2.5"/><text x="574" y="226" font-size="13" font-weight="700" text-anchor="middle" fill="#111">IF статус == 200</text></g>
+<g transform="rotate(3.5 811 226)"><rect x="722" y="203" width="177" height="46" rx="10" fill="#ffe600" stroke="#111" stroke-width="2.5"/><text x="811" y="231" font-size="13" font-weight="700" text-anchor="middle" fill="#111">LLM: напиши ответ</text></g>
+<g transform="rotate(-2.9 1038 219)"><rect x="949" y="196" width="177" height="46" rx="10" fill="#00ffa8" stroke="#111" stroke-width="2.5"/><text x="1038" y="224" font-size="13" font-weight="700" text-anchor="middle" fill="#111">IF клиент злой?</text></g>
+<g transform="rotate(-1.4 1243 223)"><rect x="1154" y="200" width="177" height="46" rx="10" fill="#ff2d95" stroke="#111" stroke-width="2.5"/><text x="1243" y="228" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Сценарий 47б</text></g>
+<g transform="rotate(4.5 125 318)"><rect x="36" y="295" width="177" height="46" rx="10" fill="#ff0033" stroke="#111" stroke-width="2.5"/><text x="125" y="323" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">ELSE</text></g>
+<g transform="rotate(4.7 382 315)"><rect x="293" y="292" width="177" height="46" rx="10" fill="#ff7a00" stroke="#111" stroke-width="2.5"/><text x="382" y="320" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Retry x3</text></g>
+<g transform="rotate(4.9 601 327)"><rect x="512" y="304" width="177" height="46" rx="10" fill="#b400ff" stroke="#111" stroke-width="2.5"/><text x="601" y="332" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">LLM: перепиши вежливо</text></g>
+<g transform="rotate(4.1 797 304)"><rect x="708" y="281" width="177" height="46" rx="10" fill="#ff2d95" stroke="#111" stroke-width="2.5"/><text x="797" y="309" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">IF длина > 500</text></g>
+<g transform="rotate(-0.7 1034 312)"><rect x="945" y="289" width="177" height="46" rx="10" fill="#ff7a00" stroke="#111" stroke-width="2.5"/><text x="1034" y="317" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Switch: канал</text></g>
+<g transform="rotate(4.1 1256 304)"><rect x="1167" y="281" width="177" height="46" rx="10" fill="#ff2d95" stroke="#111" stroke-width="2.5"/><text x="1256" y="309" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Telegram</text></g>
+<g transform="rotate(-2.8 148 406)"><rect x="59" y="383" width="177" height="46" rx="10" fill="#7cff00" stroke="#111" stroke-width="2.5"/><text x="148" y="411" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Виджет</text></g>
+<g transform="rotate(1.7 381 405)"><rect x="293" y="382" width="177" height="46" rx="10" fill="#7cff00" stroke="#111" stroke-width="2.5"/><text x="381" y="410" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Тикет</text></g>
+<g transform="rotate(-4.3 588 426)"><rect x="499" y="403" width="177" height="46" rx="10" fill="#ff2d95" stroke="#111" stroke-width="2.5"/><text x="588" y="431" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Merge</text></g>
+<g transform="rotate(-0.2 819 426)"><rect x="730" y="403" width="177" height="46" rx="10" fill="#ffe600" stroke="#111" stroke-width="2.5"/><text x="819" y="431" font-size="13" font-weight="700" text-anchor="middle" fill="#111">IF рабочее время?</text></g>
+<g transform="rotate(-3.3 1046 403)"><rect x="958" y="380" width="177" height="46" rx="10" fill="#ff0033" stroke="#111" stroke-width="2.5"/><text x="1046" y="408" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Позвать Васю</text></g>
+<g transform="rotate(1.9 1276 418)"><rect x="1187" y="395" width="177" height="46" rx="10" fill="#b400ff" stroke="#111" stroke-width="2.5"/><text x="1276" y="423" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">LLM: суммаризуй</text></g>
+<g transform="rotate(2.1 130 508)"><rect x="41" y="485" width="177" height="46" rx="10" fill="#00ffa8" stroke="#111" stroke-width="2.5"/><text x="130" y="513" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Set variable</text></g>
+<g transform="rotate(2.3 374 510)"><rect x="286" y="487" width="177" height="46" rx="10" fill="#ffe600" stroke="#111" stroke-width="2.5"/><text x="374" y="515" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Code: костыль.js</text></g>
+<g transform="rotate(-2.5 591 519)"><rect x="502" y="496" width="177" height="46" rx="10" fill="#ff0033" stroke="#111" stroke-width="2.5"/><text x="591" y="524" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Wait 5 сек</text></g>
+<g transform="rotate(3.8 802 514)"><rect x="714" y="491" width="177" height="46" rx="10" fill="#ff7a00" stroke="#111" stroke-width="2.5"/><text x="802" y="519" font-size="13" font-weight="700" text-anchor="middle" fill="#111">IF опять не то?</text></g>
+<g transform="rotate(2.2 1049 522)"><rect x="961" y="499" width="177" height="46" rx="10" fill="#00ffa8" stroke="#111" stroke-width="2.5"/><text x="1049" y="527" font-size="13" font-weight="700" text-anchor="middle" fill="#111">Fallback: "уточните"</text></g>
+<g transform="rotate(-1.6 1263 507)"><rect x="1175" y="484" width="177" height="46" rx="10" fill="#b400ff" stroke="#111" stroke-width="2.5"/><text x="1263" y="512" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">Отправить ответ</text></g>
+<g transform="rotate(-4 1180 600)"><rect x="1010" y="578" width="370" height="40" fill="#ff0033" stroke="#111" stroke-width="2.5"/><text x="1195" y="604" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">TODO: клиент написал не по сценарию</text></g>
+</svg>

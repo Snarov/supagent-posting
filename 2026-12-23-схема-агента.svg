@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="668" viewBox="0 0 1420 668" font-family="'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#161616" stroke-width="1.6"/></marker></defs>
+<rect x="0" y="0" width="1420" height="668" fill="#e6e6e6"/>
+<text x="32" y="44" font-size="26" font-weight="600" text-anchor="start" fill="#161616">Устройство ядра агента</text>
+<rect x="32" y="226" width="114" height="60" fill="#161616"/>
+<text x="89" y="261" font-size="15" font-weight="600" text-anchor="middle" fill="#ffffff">Сообщение</text>
+<rect x="1274" y="226" width="114" height="60" fill="#161616"/>
+<text x="1331" y="261" font-size="15" font-weight="600" text-anchor="middle" fill="#ffffff">Ответ</text>
+<rect x="194" y="150" width="240" height="212" fill="#ffffff" stroke="#c6c6c6" stroke-width="1"/>
+<rect x="194" y="150" width="6" height="212" fill="#6929c4"/>
+<text x="218" y="190" font-size="20" font-weight="600" text-anchor="start" fill="#161616">Роутер</text>
+<text x="218" y="216" font-size="13" font-weight="400" text-anchor="start" fill="#525252">решает, как обработать</text>
+<text x="218" y="235" font-size="13" font-weight="400" text-anchor="start" fill="#525252">сообщение</text>
+<text x="218" y="254" font-size="13" font-weight="400" text-anchor="start" fill="#525252"></text>
+<text x="218" y="273" font-size="13" font-weight="400" text-anchor="start" fill="#525252">отдельная маленькая модель</text>
+<text x="218" y="292" font-size="13" font-weight="400" text-anchor="start" fill="#525252">свой короткий контекст</text>
+<text x="218" y="311" font-size="13" font-weight="400" text-anchor="start" fill="#525252">ответ: строгий JSON</text>
+<rect x="482" y="150" width="406" height="212" fill="#ffffff" stroke="#c6c6c6" stroke-width="1"/>
+<rect x="482" y="150" width="6" height="212" fill="#009d9a"/>
+<text x="506" y="190" font-size="20" font-weight="600" text-anchor="start" fill="#161616">Генератор</text>
+<text x="506" y="216" font-size="13" font-weight="400" text-anchor="start" fill="#525252">агентский цикл: думает, действует, отвечает</text>
+<rect x="936" y="150" width="290" height="212" fill="#ffffff" stroke="#c6c6c6" stroke-width="1"/>
+<rect x="936" y="150" width="6" height="212" fill="#9f1853"/>
+<text x="960" y="190" font-size="20" font-weight="600" text-anchor="start" fill="#161616">Оценщик</text>
+<text x="960" y="216" font-size="13" font-weight="400" text-anchor="start" fill="#525252">проверяет действие до выполнения</text>
+<text x="960" y="235" font-size="13" font-weight="400" text-anchor="start" fill="#525252">и сообщение до отправки</text>
+<rect x="506" y="234" width="364" height="98" fill="#e6e6e6" stroke="#009d9a" stroke-width="1"/>
+<text x="520" y="258" font-size="14" font-weight="600" text-anchor="start" fill="#161616">Сборщик контекста</text>
+<text x="520" y="279" font-size="13" font-weight="400" text-anchor="start" fill="#525252">память, данные, история</text>
+<text x="520" y="297" font-size="13" font-weight="400" text-anchor="start" fill="#525252">и варианты возможных действий (tools)</text>
+<text x="520" y="315" font-size="13" font-weight="400" text-anchor="start" fill="#525252">собирает код, всегда одинаково</text>
+<rect x="960" y="252" width="248" height="80" fill="#e6e6e6" stroke="#9f1853" stroke-width="1"/>
+<text x="974" y="276" font-size="14" font-weight="600" text-anchor="start" fill="#161616">Свой сборщик контекста</text>
+<text x="974" y="297" font-size="13" font-weight="400" text-anchor="start" fill="#525252">свой промпт, своя модель</text>
+<text x="974" y="315" font-size="13" font-weight="400" text-anchor="start" fill="#525252">рассуждений генератора не видит</text>
+<path d="M146 256 L192 256" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M434 256 L480 256" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M888 256 L934 256" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1226 256 L1272 256" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1081 148 L1081 110 L685 110 L685 148" fill="none" stroke="#161616" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="883" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">доработка</text>
+<rect x="194" y="412" width="70" height="44" fill="#ffffff" stroke="#8d8d8d" stroke-width="2"/>
+<text x="229.0" y="439" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">Стоп</text>
+<rect x="276" y="412" width="158" height="84" fill="#ffffff" stroke="#8d8d8d" stroke-width="2"/>
+<text x="292" y="439" font-size="13" font-weight="600" text-anchor="start" fill="#161616">Быстрый путь:</text>
+<text x="292" y="461" font-size="13" font-weight="400" text-anchor="start" fill="#161616">односложный ответ</text>
+<text x="292" y="480" font-size="13" font-weight="400" text-anchor="start" fill="#161616">по скрипту</text>
+<rect x="482" y="412" width="194" height="44" fill="#ffffff" stroke="#8d8d8d" stroke-width="2"/>
+<text x="579.0" y="439" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">Инструменты</text>
+<rect x="694" y="412" width="194" height="44" fill="#ffffff" stroke="#009d9a" stroke-width="2"/>
+<text x="791.0" y="439" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">Субагенты</text>
+<rect x="936" y="412" width="290" height="104" fill="#ffffff" stroke="#8d8d8d" stroke-width="2"/>
+<text x="954" y="439" font-size="13" font-weight="600" text-anchor="start" fill="#161616">Человеку, если:</text>
+<text x="954" y="461" font-size="13" font-weight="400" text-anchor="start" fill="#161616">не получилось обработать автоматически</text>
+<text x="954" y="480" font-size="13" font-weight="400" text-anchor="start" fill="#161616">есть проблема безопасности</text>
+<text x="954" y="499" font-size="13" font-weight="400" text-anchor="start" fill="#161616">клиент явно позвал человека</text>
+<path d="M229 364 L229 410" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M355 364 L355 410" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M579 364 L579 410" fill="none" stroke="#161616" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M791 364 L791 410" fill="none" stroke="#161616" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M1081 364 L1081 410" fill="none" stroke="#161616" stroke-width="2" marker-end="url(#a)"/>
+<path d="M32 550 L1388 550" stroke="#8d8d8d" stroke-width="1"/>
+<text x="32" y="582" font-size="15" font-weight="600" text-anchor="start" fill="#161616">Что даёт</text>
+<rect x="194" y="570" width="12" height="12" fill="#6929c4"/>
+<text x="216" y="582" font-size="15" font-weight="600" text-anchor="start" fill="#161616">Роутер</text>
+<rect x="197" y="602" width="5" height="5" fill="#161616"/>
+<text x="216" y="608" font-size="13" font-weight="400" text-anchor="start" fill="#161616">защита на входе</text>
+<rect x="197" y="624" width="5" height="5" fill="#161616"/>
+<text x="216" y="630" font-size="13" font-weight="400" text-anchor="start" fill="#161616">дешёвая модель</text>
+<rect x="197" y="646" width="5" height="5" fill="#161616"/>
+<text x="216" y="652" font-size="13" font-weight="400" text-anchor="start" fill="#161616">полный путь не тратится зря</text>
+<rect x="482" y="570" width="12" height="12" fill="#009d9a"/>
+<text x="504" y="582" font-size="15" font-weight="600" text-anchor="start" fill="#161616">Генератор</text>
+<rect x="485" y="602" width="5" height="5" fill="#161616"/>
+<text x="504" y="608" font-size="13" font-weight="400" text-anchor="start" fill="#161616">права на инструменты выдаёт код</text>
+<rect x="485" y="624" width="5" height="5" fill="#161616"/>
+<text x="504" y="630" font-size="13" font-weight="400" text-anchor="start" fill="#161616">контекст всегда собран одинаково</text>
+<rect x="485" y="646" width="5" height="5" fill="#161616"/>
+<text x="504" y="652" font-size="13" font-weight="400" text-anchor="start" fill="#161616">каждый шаг виден в трассе</text>
+<rect x="936" y="570" width="12" height="12" fill="#9f1853"/>
+<text x="958" y="582" font-size="15" font-weight="600" text-anchor="start" fill="#161616">Оценщик</text>
+<rect x="939" y="602" width="5" height="5" fill="#161616"/>
+<text x="958" y="608" font-size="13" font-weight="400" text-anchor="start" fill="#161616">проверяет не тот, кто писал</text>
+<rect x="939" y="624" width="5" height="5" fill="#161616"/>
+<text x="958" y="630" font-size="13" font-weight="400" text-anchor="start" fill="#161616">ответ верный и полный</text>
+<rect x="939" y="646" width="5" height="5" fill="#161616"/>
+<text x="958" y="652" font-size="13" font-weight="400" text-anchor="start" fill="#161616">без чужих данных в ответе</text>
+</svg>
